@@ -1,0 +1,30 @@
+Arquitectura técnica:
+
+Frontend (React + TypeScript)
+├── Autenticación completa con JWT
+├── Gestión de estado global (Context API)
+├── Formularios avanzados con validación
+├── Dashboard en tiempo real
+├── Subida y gestión de archivos
+└── Interfaz responsive y moderna
+
+Backend (Node.js + Express)
+├── API REST completa
+├── Autenticación y autorización
+├── Base de datos relacional
+├── Validación de datos
+├── Manejo de archivos
+└── Logging y monitoreo
+
+Base de Datos (PostgreSQL)
+├── Usuarios y roles
+├── Proyectos y tareas
+├── Comentarios y archivos
+├── Métricas y estadísticas
+└── Relaciones complejas
+
+Despliegue (Docker + Cloud)
+├── Contenedorización completa
+├── CI/CD pipeline
+├── Monitoreo y logging
+└── Backup y escalabilidad
